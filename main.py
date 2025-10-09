@@ -18,7 +18,7 @@ client = AsyncOpenAI(
 )
 
 config = RunConfig(
-    model=OpenAIChatCompletionsModel(model="gemini-2.0-flash", openai_client=client),
+    model=OpenAIChatCompletionsModel(model="mistralai/mistral-small-3.2-24b-instruct:free", openai_client=client),
     model_provider=client,
     tracing_disabled=True
 )
